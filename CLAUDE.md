@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Acexam — a free AI-powered exam revision platform for UK students (AQA/Edexcel/OCR past papers). Students practice real past-paper questions on an exam-paper-style canvas and get AI-marked feedback. See [plan.md](plan.md) for full product spec (ingestion pipeline, marking DSL, misconception tracking, etc.) — read it when working on ingestion or marking logic, it documents the intended design in detail.
+Acexam — a free AI-powered exam revision platform for UK students (AQA/Edexcel/OCR past papers). Students practice real past-paper questions on an exam-paper-style canvas and get AI-marked feedback. See plan.md (project wiki) for full product spec (ingestion pipeline, marking DSL, misconception tracking, etc.) — read it when working on ingestion or marking logic, it documents the intended design in detail.
 
 Stack: FastAPI + asyncpg (Postgres) + Redis backend, React 19 + TypeScript + Vite frontend, Dockerized for local dev.
 

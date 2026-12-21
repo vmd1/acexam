@@ -4,7 +4,7 @@ A free AI-powered exam revision platform for UK students. Students practice
 real AQA/Edexcel/OCR past-paper questions on an exam-paper-style canvas and
 get instant, mark-scheme-accurate AI feedback — no subscriptions, no paywalls.
 
-See [plan.md](plan.md) for the full product spec (ingestion pipeline,
+See plan.md (project wiki) for the full product spec (ingestion pipeline,
 marking DSL, misconception tracking, etc.) and [CLAUDE.md](CLAUDE.md) for a
 map of the codebase's architecture.
 
@@ -79,7 +79,7 @@ owns which table.
 Optional, host-native (macOS/MLX-only) process that trains and serves
 lightweight fine-tuned marking models per spec code. See
 `backend/training/.env.example` for its configuration and
-[plan.md §6.5](plan.md) for the design.
+plan.md §6.5 (project wiki) for the design.
 
 ```bash
 cd backend/training
